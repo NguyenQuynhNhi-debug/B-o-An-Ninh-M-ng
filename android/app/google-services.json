@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024814963778",
+    "project_id": "cybersecurity-news-app",
+    "storage_bucket": "cybersecurity-news-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024814963778:android:08a214cd14ea8aabcd21db",
+        "android_client_info": {
+          "package_name": "com.example.cybersecurity_news_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ5yB9N8RczltpQKXRfRgSS6fLSBbW2ig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
