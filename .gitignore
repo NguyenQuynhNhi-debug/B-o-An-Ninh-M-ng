@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# Secret keys (Dân An ninh mạng phải chặn cái này nhé!)
+service_key.json
+firebase_key.json
+.env
